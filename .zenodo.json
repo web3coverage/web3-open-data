@@ -1,0 +1,9 @@
+{
+  "title": "web3coverage open data: Web3 Hiring Index and Korean exchange listings",
+  "upload_type": "dataset",
+  "description": "Monthly Web3 Hiring Index (open roles at crypto and Web3 companies by category, location and seniority) and Upbit/Bithumb listing history, collected by web3coverage. Data: web3coverage (https://web3coverage.com). License CC BY 4.0.",
+  "creators": [{"name": "web3coverage editors"}],
+  "license": "cc-by-4.0",
+  "keywords": ["web3", "crypto", "jobs", "hiring index", "exchange listings", "upbit", "bithumb"],
+  "related_identifiers": [{"identifier": "https://web3coverage.com/en/jobs/report", "relation": "isSupplementTo", "scheme": "url"}]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "web3coverage open data: Web3 Hiring Index and Korean exchange listings"
+authors:
+  - name: "web3coverage editors"
+    website: "https://web3coverage.com"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/web3coverage/web3-open-data"
+url: "https://web3coverage.com/en/jobs/report"
+keywords:
+  - web3
+  - crypto
+  - jobs
+  - hiring index
+  - exchange listings
+  - upbit
+  - bithumb
