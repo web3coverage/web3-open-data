@@ -1,15 +1,15 @@
 section,name,roles,share_pct,remote_pct,median_salary_usd,salary_sample
-total,all,1281,100,29,196285,
+total,all,1282,100,29,196285,
 area,Engineering,263,21,33,222500,86
-area,Product,85,7,35,202500,25
+area,Product,86,7,36,202500,26
 area,Design,42,3,50,200000,13
-area,Data & AI,142,11,25,155000,28
+area,Data & AI,141,11,24,155000,28
 area,Security,72,6,43,196285,22
-area,Marketing,144,11,23,164000,31
+area,Marketing,145,11,23,164000,32
 area,Community & DevRel,5,0,40,,
 area,Sales & BD,108,8,33,212935,29
-area,Customer support,36,3,14,118215,6
-area,"Operations, finance & legal",317,25,23,178000,93
+area,Customer support,36,3,14,105000,7
+area,"Operations, finance & legal",317,25,23,178500,92
 area,Other,67,5,24,170000,11
 skill,SQL,192,15,,,
 skill,Python,190,15,,,
@@ -66,7 +66,7 @@ company,Ripple,77,,,,
 company,Galaxy Digital,44,,,,
 company,BVNK,42,,,,
 company,BitGo,32,,,,
-company,Figure,25,,,,
+company,Figure,26,,,,
 company,Blockchain.com,24,,,,
 company,Fireblocks,23,,,,
-source,"web3coverage Web3 hiring report, data as of 2026-12-12, https://web3coverage.com/jobs/report",,,,,
+source,"web3coverage Web3 hiring report, data as of 2026-12-13, https://web3coverage.com/jobs/report",,,,,
