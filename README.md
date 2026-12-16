@@ -22,6 +22,16 @@ A monthly snapshot of open jobs at Web3 companies, taken from public job boards 
 
 Live page: https://web3coverage.com/jobs/report
 
+`YYYY-MM-seniority-remote.csv` covers the same jobs by seniority and by where remote candidates may live. Added after a reader asked for it.
+
+| section | meaning |
+|---|---|
+| level | seniority; `not stated` if the posting does not say |
+| remote | remote roles: all, with a stated region, and open to the USA only |
+| remote_region | countries or regions named in remote postings; one job can name several, so shares add up to more than 100% |
+
+Levels and regions are extracted from the job text by an AI model and can contain errors. `share_pct` for `level` and `remote` is the share of the group: all jobs, all remote jobs, or remote jobs with a stated region for `USA only` and `remote_region`.
+
 ### Korean exchange listings (`korea-exchange-listings/`)
 
 New KRW listings on Upbit and Bithumb and how the price moved after listing. Prices come from the exchanges' public APIs. The base price is the volume-weighted average price (VWAP) of the first trading day, because the opening auction price is often far off.
