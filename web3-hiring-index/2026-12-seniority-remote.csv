@@ -1,22 +1,23 @@
 section,name,roles,share_pct
-total,all,1289,100
-level,senior,423,33
-level,not stated,358,28
-level,lead,163,13
-level,head,144,11
-level,middle,109,8
-level,junior,46,4
-level,intern,46,4
-remote,all remote,360,100
-remote,region stated,279,78
-remote,USA only,172,62
-remote_region,USA,187,67
+total,all,1282,100
+level,senior,421,33
+level,not stated,356,28
+level,lead,160,12
+level,head,146,11
+level,middle,109,9
+level,junior,45,4
+level,intern,45,4
+remote,all remote,358,100
+remote,region stated,278,78
+remote,USA only,170,61
+remote_region,USA,186,67
 remote_region,EMEA,20,7
 remote_region,Europe,14,5
 remote_region,Canada,12,4
-remote_region,United Kingdom,11,4
-remote_region,Singapore,6,2
+remote_region,United Kingdom,12,4
 remote_region,APAC,5,2
+remote_region,Singapore,5,2
+remote_region,India,4,1
 remote_region,LATAM,4,1
 remote_region,United Arab Emirates,4,1
 remote_region,Argentina,3,1
@@ -25,7 +26,6 @@ remote_region,Poland,3,1
 remote_region,Americas,2,1
 remote_region,"Americas (North, South, Central)",2,1
 remote_region,Brazil,2,1
-remote_region,India,2,1
 remote_region,Luxembourg,2,1
 remote_region,Malta,2,1
 remote_region,Netherlands,2,1
