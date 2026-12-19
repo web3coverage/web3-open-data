@@ -6,7 +6,7 @@ License: [CC BY 4.0](LICENSE). Free to use, including commercially. Please cite 
 
 ## Research
 
-Short summaries of our research with numbers and sources: crypto hacks of 2026 compared across seven trackers, prices after Korean exchange listings, Web3 hiring in December 2026. See [research/](research/).
+Short summaries of our research with numbers and sources: where the biggest exchanges are licensed, crypto hacks of 2026 compared across seven trackers, prices after Korean exchange listings, Web3 hiring in December 2026. See [research/](research/).
 
 ## Datasets
 
