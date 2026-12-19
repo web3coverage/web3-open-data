@@ -32,6 +32,12 @@ Live page: https://web3coverage.com/jobs/report
 
 Levels and regions are extracted from the job text by an AI model and can contain errors. `share_pct` for `level` and `remote` is the share of the group: all jobs, all remote jobs, or remote jobs with a stated region for `USA only` and `remote_region`.
 
+### Crypto exchange licence registries (`exchange-registries/`)
+
+Official regulator lists of crypto exchanges for 10 jurisdictions (India, Turkey, Indonesia, EU MiCA, Kenya, Pakistan, Thailand, Kazakhstan, Uzbekistan, Brazil) in one CSV, with the source of every row. Details in `exchange-registries/README.md`.
+
+Live page: https://web3coverage.com/en/exchanges
+
 ### Korean exchange listings (`korea-exchange-listings/`)
 
 New KRW listings on Upbit and Bithumb and how the price moved after listing. Prices come from the exchanges' public APIs. The base price is the volume-weighted average price (VWAP) of the first trading day, because the opening auction price is often far off.
