@@ -38,6 +38,12 @@ Official regulator lists of crypto exchanges for 10 jurisdictions (India, Turkey
 
 Live page: https://web3coverage.com/en/exchanges
 
+### Korea premium, daily (`korea-premium/`)
+
+How much more BTC and USDT cost on Upbit than abroad, one row per day since September 2026, plus the Coinbase premium. Details in `korea-premium/README.md`.
+
+Live chart: https://web3coverage.com/en/premium
+
 ### Korean exchange listings (`korea-exchange-listings/`)
 
 New KRW listings on Upbit and Bithumb and how the price moved after listing. Prices come from the exchanges' public APIs. The base price is the volume-weighted average price (VWAP) of the first trading day, because the opening auction price is often far off.

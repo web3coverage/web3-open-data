@@ -1,16 +1,16 @@
 section,name,roles,share_pct
-total,all,1279,100
-level,senior,417,33
-level,not stated,359,28
-level,lead,158,12
+total,all,1286,100
+level,senior,420,33
+level,not stated,360,28
+level,lead,159,12
 level,head,143,11
-level,middle,111,9
+level,middle,112,9
 level,intern,48,4
-level,junior,43,3
-remote,all remote,356,100
-remote,region stated,285,80
-remote,USA only,174,61
-remote_region,USA,191,67
+level,junior,44,3
+remote,all remote,357,100
+remote,region stated,286,80
+remote,USA only,175,61
+remote_region,USA,192,67
 remote_region,EMEA,20,7
 remote_region,Canada,14,5
 remote_region,Europe,13,5
