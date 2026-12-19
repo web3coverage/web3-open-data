@@ -4,6 +4,10 @@ Free datasets on the crypto and Web3 market, collected and updated by [web3cover
 
 License: [CC BY 4.0](LICENSE). Free to use, including commercially. Please cite as **"Data: web3coverage"** with a link to https://web3coverage.com.
 
+## Research
+
+Short summaries of our research with numbers and sources: crypto hacks of 2026 compared across seven trackers, Web3 hiring in December 2026. See [research/](research/).
+
 ## Datasets
 
 ### Web3 Hiring Index (`web3-hiring-index/`)
