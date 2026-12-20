@@ -1,23 +1,23 @@
 section,name,roles,share_pct,remote_pct,median_salary_usd,salary_sample
-total,all,1271,100,28,195000,
+total,all,1274,100,28,195000,
 area,Engineering,258,20,30,220000,80
 area,Product,89,7,40,202500,28
 area,Design,42,3,48,200000,13
-area,Data & AI,131,10,22,160000,26
+area,Data & AI,132,10,22,160000,26
 area,Security,68,5,40,195000,20
 area,Marketing,154,12,22,164000,33
 area,Community & DevRel,5,0,40,,
 area,Sales & BD,105,8,33,212935,26
-area,Customer support,39,3,8,105000,7
-area,"Operations, finance & legal",312,25,24,175000,93
+area,Customer support,40,3,8,105000,7
+area,"Operations, finance & legal",313,25,24,175000,93
 area,Other,68,5,24,170000,10
-skill,SQL,199,16,,,
-skill,Python,192,15,,,
-skill,AML,139,11,,,
+skill,SQL,200,16,,,
+skill,Python,193,15,,,
+skill,AML,141,11,,,
 skill,Go,124,10,,,
 skill,DeFi,108,8,,,
 skill,Java,108,8,,,
-skill,AWS,105,8,,,
+skill,AWS,106,8,,,
 skill,LLM,102,8,,,
 skill,Kubernetes,75,6,,,
 skill,Smart contracts,50,4,,,
@@ -61,7 +61,7 @@ company,Binance,232,,,,
 company,OKX,186,,,,
 company,Coinbase,144,,,,
 company,Bybit,124,,,,
-company,Crypto.com,80,,,,
+company,Crypto.com,83,,,,
 company,Ripple,79,,,,
 company,Galaxy Digital,46,,,,
 company,BVNK,34,,,,
@@ -69,4 +69,4 @@ company,BitGo,33,,,,
 company,Blockchain.com,27,,,,
 company,Fireblocks,25,,,,
 company,Figure,23,,,,
-source,"web3coverage Web3 hiring report, data as of 2026-12-19, https://web3coverage.com/jobs/report",,,,,
+source,"web3coverage Web3 hiring report, data as of 2026-12-20, https://web3coverage.com/jobs/report",,,,,
