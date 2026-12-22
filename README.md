@@ -4,6 +4,19 @@ Free datasets on the crypto and Web3 market, collected and updated by [web3cover
 
 License: [CC BY 4.0](LICENSE). Free to use, including commercially. Please cite as **"Data: web3coverage"** with a link to https://web3coverage.com.
 
+## Latest numbers
+
+Refreshed every day from the files below.
+
+<!-- LATEST:START -->
+| | | Date |
+|---|---|---|
+| Open Web3 jobs | 1,272, 27% remote | 2026-12-22 |
+| Bitcoin premium in Korea | +1.25% | 2026-12-21 |
+| Newest Korean listing | STRK on Upbit | 2026-12-07 |
+| Next airdrop claim deadline | River | 2026-12-31 |
+<!-- LATEST:END -->
+
 ## Research
 
 Short summaries of our research with numbers and sources: where the biggest exchanges are licensed, crypto hacks of 2026 compared across seven trackers, prices after Korean exchange listings, Web3 hiring in December 2026. See [research/](research/).
@@ -25,6 +38,8 @@ A monthly snapshot of open jobs at Web3 companies, taken from public job boards 
 | salary_sample | number of postings with a stated salary |
 
 Live page: https://web3coverage.com/jobs/report
+
+`daily.csv` is the same count day by day since 7 December 2026, for all jobs and for each job family (`total` and `area` rows). It has the columns above plus `date` (UTC). Days without a snapshot are missing, not filled in.
 
 `YYYY-MM-seniority-remote.csv` covers the same jobs by seniority and by where remote candidates may live. Added after a reader asked for it.
 
@@ -68,4 +83,6 @@ Live pages: https://web3coverage.com/listings and https://web3coverage.com/premi
 
 ## Updates
 
-The hiring index gets a new file each month. The listings file is refreshed regularly.
+Every day: Korean listings, Korea premium, airdrops and the daily hiring series. Each month: a new hiring index file. The licence registries are updated by hand when regulators change their lists.
+
+Found a mistake or need another cut of the data? [Open an issue](https://github.com/web3coverage/web3-open-data/issues).
