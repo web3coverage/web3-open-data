@@ -1,5 +1,4 @@
 project,token,status,event,date_utc,date_precision,eligibility,excluded_regions,source_url
-Jumper,JUMP,confirmed,choice,2026-12-18T13:00:00Z,exact,For Loyalty Pass level 17 and above. Choose between a partly vested and a fully liquid share. Without a choice you get the liquid one.,Sanctioned wallets are excluded.,https://jumper.xyz/learn/jump-allocation-logic-and-eligibility
 River,RIVER,claim_open,claim_ends,2026-12-31,day,"For Season 6 participants. They collect River Pts, which convert into staked RIVER.",,https://blog.riverai.inc/s6-conclusion/
 Extended,XTEN,claim_open,terms,2026-12-31T23:59:00Z,exact,For traders with points in the November 6 snapshot. You need to accept the distribution terms.,"US, UK, Canada and sanctioned territories are excluded.",https://docs.extended.exchange/legal/xten-community-distribution-terms.md
 Katana,KAT,claim_open,claim_ends,2026-12-31T23:59:00Z,exact,"For early participants: pre-depositors, Kaito Yappers, founding KAT stakers and pre-stakers, and some vKAT stakers. Unclaimed KAT is lost after the deadline.",,https://katana.network/blog/legacy-kat-reward-campaigns
