@@ -11,9 +11,9 @@ Refreshed every day from the files below.
 <!-- LATEST:START -->
 | | | Date |
 |---|---|---|
-| Open Web3 jobs | 1,268, 27% remote | 2026-12-23 |
-| Bitcoin premium in Korea | +0.59% | 2026-12-22 |
-| Newest Korean listing | STRK on Upbit | 2026-12-07 |
+| Open Web3 jobs | 1,252, 27% remote | 2026-12-24 |
+| Bitcoin premium in Korea | +1.14% | 2026-12-23 |
+| Newest Korean listing | NOT on Bithumb | 2026-12-24 |
 | Next airdrop claim deadline | River | 2026-12-31 |
 <!-- LATEST:END -->
 
