@@ -1,25 +1,25 @@
 section,name,roles,share_pct
-total,all,1257,100
-level,senior,422,34
-level,not stated,357,28
-level,lead,152,12
+total,all,1252,100
+level,senior,421,34
+level,not stated,357,29
+level,lead,150,12
 level,head,140,11
-level,middle,103,8
-level,intern,44,4
+level,middle,102,8
+level,intern,43,3
 level,junior,39,3
-remote,all remote,339,100
-remote,region stated,269,79
-remote,USA only,171,64
-remote_region,USA,184,68
-remote_region,EMEA,20,7
-remote_region,Canada,12,4
+remote,all remote,335,100
+remote,region stated,266,79
+remote,USA only,168,63
+remote_region,USA,181,68
+remote_region,EMEA,19,7
+remote_region,Canada,12,5
 remote_region,Europe,11,4
 remote_region,United Kingdom,10,4
 remote_region,LATAM,8,3
 remote_region,APAC,6,2
 remote_region,Singapore,5,2
-remote_region,Argentina,4,1
-remote_region,India,4,1
+remote_region,Argentina,4,2
+remote_region,India,4,2
 remote_region,Brazil,3,1
 remote_region,Ireland,3,1
 remote_region,Poland,3,1
@@ -27,7 +27,6 @@ remote_region,United Arab Emirates,3,1
 remote_region,"Americas (North, South, Central)",2,1
 remote_region,Global,2,1
 remote_region,Indonesia,2,1
-remote_region,Malta,2,1
 remote_region,Mexico,2,1
 remote_region,Netherlands,2,1
 remote_region,Northeast Asia,2,1
@@ -42,8 +41,10 @@ remote_region,China,1,0
 remote_region,Colombia,1,0
 remote_region,EU,1,0
 remote_region,Italy,1,0
+remote_region,Kazakhstan,1,0
 remote_region,London,1,0
 remote_region,Luxembourg,1,0
+remote_region,Malta,1,0
 remote_region,Middle East,1,0
 remote_region,Nigeria,1,0
 remote_region,North America,1,0
