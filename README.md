@@ -81,6 +81,10 @@ New KRW listings on Upbit and Bithumb and how the price moved after listing. Pri
 
 Live pages: https://web3coverage.com/listings and https://web3coverage.com/premium
 
+## Examples
+
+[examples/korea_listings_after_a_month.py](examples/korea_listings_after_a_month.py) reads the listings table and shows where coins traded 30 days after an Upbit or Bithumb listing. Python 3.9+, no packages. The table keeps a rolling window of about 200 days, so the numbers move.
+
 ## Updates
 
 Every day: Korean listings, Korea premium, airdrops and the daily hiring series. Each month: a new hiring index file. The licence registries are updated by hand when regulators change their lists.
