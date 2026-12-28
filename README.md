@@ -11,8 +11,8 @@ Refreshed every day from the files below.
 <!-- LATEST:START -->
 | | | Date |
 |---|---|---|
-| Open Web3 jobs | 1,240, 27% remote | 2026-12-27 |
-| Bitcoin premium in Korea | +0.80% | 2026-12-26 |
+| Open Web3 jobs | 1,236, 27% remote | 2026-12-28 |
+| Bitcoin premium in Korea | +0.60% | 2026-12-27 |
 | Newest Korean listing | NOT on Bithumb | 2026-12-24 |
 | Next airdrop claim deadline | River | 2026-12-31 |
 <!-- LATEST:END -->
