@@ -215,3 +215,15 @@ date,section,name,roles,share_pct,remote_pct,median_salary_usd,salary_sample
 2026-12-28,area,Customer support,45,4,7,105000,6
 2026-12-28,area,"Operations, finance & legal",303,25,21,171000,87
 2026-12-28,area,Other,58,5,24,148500,11
+2026-12-29,total,all,1229,100,26,195000,
+2026-12-29,area,Engineering,238,19,29,217500,69
+2026-12-29,area,Product,91,7,35,202500,25
+2026-12-29,area,Design,41,3,46,214666,12
+2026-12-29,area,Data & AI,124,10,21,160000,23
+2026-12-29,area,Security,66,5,36,202482.5,21
+2026-12-29,area,Marketing,158,13,22,164000,33
+2026-12-29,area,Community & DevRel,5,0,40,,
+2026-12-29,area,Sales & BD,101,8,31,200000,26
+2026-12-29,area,Customer support,45,4,7,105000,6
+2026-12-29,area,"Operations, finance & legal",302,25,21,175000,90
+2026-12-29,area,Other,58,5,24,148500,11
