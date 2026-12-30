@@ -11,9 +11,9 @@ Refreshed every day from the files below.
 <!-- LATEST:START -->
 | | | Date |
 |---|---|---|
-| Open Web3 jobs | 1,229, 26% remote | 2026-12-29 |
-| Bitcoin premium in Korea | +0.88% | 2026-12-28 |
-| Newest Korean listing | NOT on Bithumb | 2026-12-24 |
+| Open Web3 jobs | 1,223, 26% remote | 2026-12-30 |
+| Bitcoin premium in Korea | +0.87% | 2026-12-29 |
+| Newest Korean listing | ICNT on Upbit | 2026-12-29 |
 | Next airdrop claim deadline | River | 2026-12-31 |
 <!-- LATEST:END -->
 
