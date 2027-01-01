@@ -1,0 +1,55 @@
+section,name,roles,share_pct
+total,all,1208,100
+level,senior,398,33
+level,not stated,359,30
+level,lead,137,11
+level,head,135,11
+level,middle,99,8
+level,intern,41,3
+level,junior,39,3
+remote,all remote,305,100
+remote,region stated,240,79
+remote,USA only,152,63
+remote_region,USA,165,69
+remote_region,EMEA,17,7
+remote_region,Canada,10,4
+remote_region,United Kingdom,10,4
+remote_region,Europe,8,3
+remote_region,LATAM,8,3
+remote_region,APAC,5,2
+remote_region,Argentina,4,2
+remote_region,India,4,2
+remote_region,Singapore,4,2
+remote_region,Brazil,3,1
+remote_region,Ireland,3,1
+remote_region,"Americas (North, South, Central)",2,1
+remote_region,Indonesia,2,1
+remote_region,Mexico,2,1
+remote_region,Netherlands,2,1
+remote_region,Northeast Asia,2,1
+remote_region,Philippines,2,1
+remote_region,Poland,2,1
+remote_region,Thailand,2,1
+remote_region,United Arab Emirates,2,1
+remote_region,AMER,1,0
+remote_region,Americas,1,0
+remote_region,Anywhere,1,0
+remote_region,Australia,1,0
+remote_region,Bermuda,1,0
+remote_region,China,1,0
+remote_region,Colombia,1,0
+remote_region,EU,1,0
+remote_region,Global,1,0
+remote_region,Kazakhstan,1,0
+remote_region,London,1,0
+remote_region,Luxembourg,1,0
+remote_region,Middle East,1,0
+remote_region,Nigeria,1,0
+remote_region,North America,1,0
+remote_region,North America (EST),1,0
+remote_region,"North America, South America (AMER)",1,0
+remote_region,Pakistan,1,0
+remote_region,Paris,1,0
+remote_region,South America,1,0
+remote_region,South Korea,1,0
+remote_region,Southeast Asia,1,0
