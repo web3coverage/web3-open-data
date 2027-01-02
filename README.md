@@ -11,8 +11,8 @@ Refreshed every day from the files below.
 <!-- LATEST:START -->
 | | | Date |
 |---|---|---|
-| Open Web3 jobs | 1,199, 25% remote | 2027-01-01 |
-| Bitcoin premium in Korea | +1.42% | 2026-12-31 |
+| Open Web3 jobs | 1,200, 25% remote | 2027-01-02 |
+| Bitcoin premium in Korea | +2.12% | 2027-01-01 |
 | Newest Korean listing | USDGO on Upbit | 2026-12-31 |
 | Next airdrop claim deadline | Grass | 2027-01-22 |
 <!-- LATEST:END -->
